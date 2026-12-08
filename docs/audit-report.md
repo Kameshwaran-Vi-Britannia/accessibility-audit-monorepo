@@ -18,9 +18,9 @@ Lab metrics: FCP 3.1 s, LCP 19.6 s, TBT 150 ms, CLS 0.106, Speed Index 9.8 s.
 
 Screenshots are in `screenshots/`:
 
-- `screenshots/Screenshot_2026_1208_183150.png`
-- `screenshots/Screenshot_2026_1208_184724.png`
-- `screenshots/Screenshot_2026_1208_184745.png`
+- (screenshots/Screenshot_2026_1208_183150.png)
+- (screenshots/Screenshot_2026_1208_184724.png)
+- (screenshots/Screenshot_2026_1208_184745.png)
   
 ## Keyboard-only pass
 
